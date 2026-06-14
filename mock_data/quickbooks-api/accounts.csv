@@ -1,0 +1,16 @@
+id,name,type,detail_type,balance,currency,active,description
+ACC-001,Business Checking,Bank,Checking,4862.33,USD,true,United Bank business checking ****7812
+ACC-002,Personal Checking,Bank,Checking,2184.50,USD,true,United Bank personal checking
+ACC-003,Personal Savings,Bank,Savings,8200.00,USD,true,United Bank emergency fund
+ACC-004,Business Savings,Bank,Savings,3100.00,USD,true,United Bank business reserve
+ACC-005,Accounts Receivable,Accounts Receivable,Accounts Receivable,1125.00,USD,true,Outstanding client invoices
+ACC-006,Design Income,Income,Service/Fee Income,0.00,USD,true,Client design services revenue
+ACC-007,Software & Subscriptions,Expense,Software,0.00,USD,true,Adobe CC / Figma / Spotify / etc
+ACC-008,Office Supplies,Expense,Office General,0.00,USD,true,Paper / ink / misc supplies
+ACC-009,Vehicle,Expense,Auto,0.00,USD,true,Gas / maintenance / insurance
+ACC-010,Rent,Expense,Rent or Lease,0.00,USD,true,312 Neville St Apt 2
+ACC-011,Utilities,Expense,Utilities,0.00,USD,true,Water / electric / phone
+ACC-012,Health,Expense,Insurance - Health,0.00,USD,true,ACA premium / therapy / meds
+ACC-013,Groceries,Expense,Groceries,0.00,USD,true,Weekly food
+ACC-014,Taxes Payable,Other Current Liability,Tax Payable,0.00,USD,true,Quarterly estimated tax set-aside
+ACC-015,Capital One Visa 4471,Credit Card,Credit Card,0.00,USD,true,Business card - paid monthly

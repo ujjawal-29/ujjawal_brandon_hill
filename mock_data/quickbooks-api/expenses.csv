@@ -1,0 +1,17 @@
+id,date,vendor,description,category,amount,currency,account,payment_method,status,memo
+EXP-0901,2026-09-01,Google Fi,Phone service - Sep 2026,Utilities,40.00,USD,Business Checking,Auto-debit,Paid,Monthly phone
+EXP-0902,2026-09-01,Spotify,Spotify Premium - Sep 2026,Software & Subscriptions,10.99,USD,Business Checking,Visa 4471,Paid,Working music
+EXP-0903,2026-09-01,Apple iCloud,iCloud Storage 200GB,Software & Subscriptions,2.99,USD,Business Checking,Visa 4471,Paid,Cloud backup
+EXP-0904,2026-09-01,Notion Labs,Notion Personal Pro - Sep,Software & Subscriptions,10.00,USD,Business Checking,Visa 4471,Paid,Project mgmt
+EXP-0905,2026-09-03,Figma Inc,Figma Professional Team - Sep,Software & Subscriptions,54.99,USD,Business Checking,Visa 4471,Paid,Monthly design tool
+EXP-0906,2026-09-05,Dr. Gina Ferrante,Therapy copay - Sep 2,Health,40.00,USD,Personal Checking,Debit,Paid,Biweekly session
+EXP-0907,2026-09-11,Adobe Inc,Creative Cloud - Sep 2026,Software & Subscriptions,54.99,USD,Business Checking,Visa 4471,Paid,Monthly design software
+EXP-0908,2026-09-15,Kroger,Groceries,Groceries,67.42,USD,Personal Checking,Debit,Paid,Weekly groceries
+EXP-0909,2026-09-19,Dr. Gina Ferrante,Therapy copay - Sep 16,Health,40.00,USD,Personal Checking,Debit,Paid,Biweekly session
+EXP-0910,2026-09-21,Kroger,Groceries + batch cook supplies,Groceries,83.15,USD,Personal Checking,Debit,Paid,Sunday batch cook
+EXP-0911,2026-09-25,Capital One,Visa 4471 statement payment - Aug balance,Credit Card Payment,287.91,USD,Business Checking,Auto-pay,Paid,Paid in full
+EXP-0912,2026-09-30,Brandon Hill (Landlord),Rent - 312 Neville St Apt 2 - Oct,Rent,650.00,USD,Personal Checking,Check,Paid,October rent
+EXP-0913,2026-09-30,WV American Water,Water/sewer - Sep,Utilities,44.20,USD,Personal Checking,Auto-debit,Paid,Monthly water
+EXP-0914,2026-09-30,Appalachian Power,Electric - Sep,Utilities,62.35,USD,Personal Checking,Auto-debit,Paid,Monthly electric
+EXP-0915,2026-08-15,Adobe Inc,Creative Cloud - Aug 2026,Software & Subscriptions,54.99,USD,Business Checking,Visa 4471,Paid,Monthly design software
+EXP-0916,2026-08-03,Figma Inc,Figma Professional Team - Aug,Software & Subscriptions,54.99,USD,Business Checking,Visa 4471,Paid,Monthly design tool

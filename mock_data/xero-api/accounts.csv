@@ -1,0 +1,5 @@
+account_id,name,type,code,status,description,currency_code
+XR-ACC-001,Sales,REVENUE,200,ACTIVE,Revenue from services,USD
+XR-ACC-002,Bank Account,BANK,090,ACTIVE,Linked bank - evaluation only,USD
+XR-ACC-003,Office Expenses,EXPENSE,400,ACTIVE,General office,USD
+XR-ACC-004,Accounts Receivable,CURRENT,120,ACTIVE,Trade receivables,USD

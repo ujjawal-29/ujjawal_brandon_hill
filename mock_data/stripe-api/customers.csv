@@ -1,0 +1,8 @@
+id,name,email,created,default_payment_method,description,metadata
+cus_nina_vasquez,Nina Vasquez,nina.vasquez.boutique@gmail.com,2024-03-15T09:00:00Z,pm_card_visa,Boutique on Main - retainer client,
+cus_patrick_hale,Patrick Hale,phale@beckleyrealty.com,2024-06-01T14:30:00Z,pm_card_visa,Hale Realty Group - quarterly print,
+cus_dina_wu,Dina Wu,dwu@mountainheritagearts.org,2024-09-10T11:00:00Z,pm_card_visa,Mountain Heritage Arts - annual report,
+cus_willow_co,Willow & Co,hello@willowandco.com,2026-07-22T10:15:00Z,pm_card_visa,Branding client - logo and identity,
+cus_elk_valley,Elk Valley Farm,sarah@elkvalleyfarm.com,2026-08-28T13:45:00Z,pm_card_mastercard,Brand package engagement,
+cus_greenbriar,Greenbriar Candles,info@greenbriarcandles.com,2025-11-04T16:00:00Z,pm_card_visa,Completed brand identity,
+cus_misc_web,Web Maintenance Client,client@example.com,2025-04-20T08:30:00Z,pm_card_visa,Misc web maintenance,

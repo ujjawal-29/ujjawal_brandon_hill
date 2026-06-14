@@ -1,0 +1,4 @@
+invoice_id,contact_id,date,due_date,status,line_amount_types,sub_total,total_tax,total,currency_code,type,reference,sent_to_contact
+INV-XR-001,CON-001,2026-01-15,2026-02-15,PAID,Exclusive,500.00,0.00,500.00,USD,ACCREC,Test invoice during eval,false
+INV-XR-002,CON-002,2026-01-20,2026-02-20,VOIDED,Exclusive,750.00,0.00,750.00,USD,ACCREC,Voided - moved to QuickBooks,false
+INV-XR-003,CON-001,2026-02-01,2026-03-01,DRAFT,Exclusive,375.00,0.00,375.00,USD,ACCREC,Draft - never sent,false

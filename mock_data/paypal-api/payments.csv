@@ -1,0 +1,4 @@
+payment_id,date,payer_email,payer_name,amount,currency,status,invoice_id,payment_method
+PAY-PP-001,2025-11-02T14:30:00Z,oldclient@example.com,River Bend Pottery,225.00,USD,COMPLETED,HDS-2025-0844,paypal_balance
+PAY-PP-002,2025-08-18T09:45:00Z,samantha.l@gmail.com,Samantha Liu,150.00,USD,COMPLETED,HDS-2025-0831,bank_transfer
+PAY-PP-003,2025-06-04T16:20:00Z,oldclient@example.com,River Bend Pottery,375.00,USD,COMPLETED,HDS-2025-0819,paypal_balance

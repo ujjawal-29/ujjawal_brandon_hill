@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Brandon's Podcast Subscriptions</title>
+    <dateCreated>2026-09-30</dateCreated>
+  </head>
+  <body>
+    <outline text="Design" title="Design">
+      <outline type="rss" text="99% Invisible" title="99% Invisible"
+        xmlUrl="https://feeds.simplecast.com/BqbsxVfO" htmlUrl="https://99percentinvisible.org"/>
+      <outline type="rss" text="Design Matters with Debbie Millman" title="Design Matters with Debbie Millman"
+        xmlUrl="https://feeds.megaphone.fm/designmatters" htmlUrl="https://www.designmattersmedia.com"/>
+    </outline>
+    <outline text="Culture" title="Culture">
+      <outline type="rss" text="The Anthropocene Reviewed" title="The Anthropocene Reviewed"
+        xmlUrl="https://feeds.wnyc.org/anthropocenereviewed" htmlUrl=""/>
+      <outline type="rss" text="On Being with Krista Tippett" title="On Being with Krista Tippett"
+        xmlUrl="https://feeds.simplecast.com/qdBaZJWx" htmlUrl="https://onbeing.org"/>
+    </outline>
+  </body>
+</opml>

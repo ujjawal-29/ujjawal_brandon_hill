@@ -1,0 +1,5 @@
+transaction_id,date,type,status,gross_amount,fee_amount,net_amount,currency,payer_email,payer_name,transaction_subject
+TXN-PP-001,2025-11-02T14:30:00Z,Payment,Completed,225.00,-6.83,218.17,USD,oldclient@example.com,River Bend Pottery,Invoice HDS-2025-0844 - logo revision
+TXN-PP-002,2025-08-18T09:45:00Z,Payment,Completed,150.00,-4.65,145.35,USD,samantha.l@gmail.com,Samantha Liu,Invoice HDS-2025-0831 - web update
+TXN-PP-003,2025-06-04T16:20:00Z,Payment,Completed,375.00,-11.18,363.82,USD,oldclient@example.com,River Bend Pottery,Invoice HDS-2025-0819 - brand refresh
+TXN-PP-004,2025-03-22T11:10:00Z,Refund,Completed,-75.00,2.48,-72.52,USD,samantha.l@gmail.com,Samantha Liu,Partial refund - scope change

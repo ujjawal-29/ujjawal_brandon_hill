@@ -1,0 +1,4 @@
+contact_id,name,email,phone,is_supplier,is_customer,contact_status
+CON-001,Test Client A,testclient@example.com,,false,true,ACTIVE
+CON-002,Test Client B,testb@example.com,,false,true,ACTIVE
+CON-003,Office Depot,orders@officedepot.com,,true,false,ACTIVE

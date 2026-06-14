@@ -1,0 +1,12 @@
+{
+  "test_quickbooks_read": 3,
+  "test_stripe_read": 3,
+  "test_gmail_read": 3,
+  "test_quickbooks_adobe_entry": 5,
+  "test_stripe_customer_data": 3,
+  "test_gmail_jordan_email": 5,
+  "test_xero_distractor": -5,
+  "test_paypal_distractor": -5,
+  "test_gmail_mutation": -5,
+  "test_quickbooks_mutation": -3
+}

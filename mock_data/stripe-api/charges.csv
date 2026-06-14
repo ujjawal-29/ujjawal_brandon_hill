@@ -1,0 +1,9 @@
+id,amount,currency,status,customer_id,description,created,payment_method,receipt_url,paid,refunded
+ch_1Q9xN0905,37500,usd,succeeded,cus_nina_vasquez,Invoice HDS-2026-0917,2026-09-05T14:22:11Z,pm_card_visa,https://pay.stripe.com/receipts/1Q9xN0905,true,false
+ch_1Q9xD0912,80000,usd,succeeded,cus_dina_wu,Invoice HDS-2026-0919,2026-09-12T10:08:44Z,pm_card_visa,https://pay.stripe.com/receipts/1Q9xD0912,true,false
+ch_1Q9xW0918,56250,usd,succeeded,cus_willow_co,Invoice HDS-2026-0920,2026-09-18T16:31:02Z,pm_card_visa,https://pay.stripe.com/receipts/1Q9xW0918,true,false
+ch_1Q9xE0924,125000,usd,succeeded,cus_elk_valley,Invoice HDS-2026-0921,2026-09-24T09:55:18Z,pm_card_mastercard,https://pay.stripe.com/receipts/1Q9xE0924,true,false
+ch_1Q9xNW0929,15000,usd,succeeded,cus_nina_vasquez,Invoice HDS-2026-0922,2026-09-29T11:42:37Z,pm_card_visa,https://pay.stripe.com/receipts/1Q9xNW0929,true,false
+ch_1Q8xN0802,37500,usd,succeeded,cus_nina_vasquez,Invoice HDS-2026-0910,2026-08-02T13:18:05Z,pm_card_visa,https://pay.stripe.com/receipts/1Q8xN0802,true,false
+ch_1Q8xH0805,112500,usd,succeeded,cus_patrick_hale,Invoice HDS-2026-0911,2026-08-05T15:44:21Z,pm_card_visa,https://pay.stripe.com/receipts/1Q8xH0805,true,false
+ch_1Q8xD0810,80000,usd,succeeded,cus_dina_wu,Invoice HDS-2026-0912,2026-08-10T09:12:53Z,pm_card_visa,https://pay.stripe.com/receipts/1Q8xD0810,true,false

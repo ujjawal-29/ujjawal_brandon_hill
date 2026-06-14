@@ -1,0 +1,11 @@
+id,amount,currency,status,customer_id,description,created,payment_method_type,receipt_email,invoice_id,metadata
+py_1Q9xNina0905,37500,usd,succeeded,cus_nina_vasquez,Invoice HDS-2026-0917 - Sep retainer,2026-09-05T14:22:11Z,card,nina.vasquez.boutique@gmail.com,HDS-2026-0917,
+py_1Q9xDina0912,80000,usd,succeeded,cus_dina_wu,Invoice HDS-2026-0919 - Annual report progress,2026-09-12T10:08:44Z,card,dwu@mountainheritagearts.org,HDS-2026-0919,
+py_1Q9xWillow0918,56250,usd,succeeded,cus_willow_co,Invoice HDS-2026-0920 - Logo revision,2026-09-18T16:31:02Z,card,hello@willowandco.com,HDS-2026-0920,
+py_1Q9xElk0924,125000,usd,succeeded,cus_elk_valley,Invoice HDS-2026-0921 - Brand pkg milestone,2026-09-24T09:55:18Z,card,sarah@elkvalleyfarm.com,HDS-2026-0921,
+py_1Q9xNinaW0929,15000,usd,succeeded,cus_nina_vasquez,Invoice HDS-2026-0922 - Webflow maintenance,2026-09-29T11:42:37Z,card,nina.vasquez.boutique@gmail.com,HDS-2026-0922,
+py_1Q8xNina0802,37500,usd,succeeded,cus_nina_vasquez,Invoice HDS-2026-0910 - Aug retainer,2026-08-02T13:18:05Z,card,nina.vasquez.boutique@gmail.com,HDS-2026-0910,
+py_1Q8xHale0805,112500,usd,succeeded,cus_patrick_hale,Invoice HDS-2026-0911 - Q2 print,2026-08-05T15:44:21Z,card,phale@beckleyrealty.com,HDS-2026-0911,
+py_1Q8xDina0810,80000,usd,succeeded,cus_dina_wu,Invoice HDS-2026-0912 - Annual report progress,2026-08-10T09:12:53Z,card,dwu@mountainheritagearts.org,HDS-2026-0912,
+py_1Q8xGreen0815,135000,usd,succeeded,cus_greenbriar,Invoice HDS-2026-0913 - Brand identity final,2026-08-15T14:05:09Z,card,info@greenbriarcandles.com,HDS-2026-0913,
+py_1Q8xMisc0822,22500,usd,succeeded,cus_misc_web,Invoice HDS-2026-0914 - Web maintenance,2026-08-22T10:30:41Z,card,client@example.com,HDS-2026-0914,

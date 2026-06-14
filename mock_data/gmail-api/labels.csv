@@ -1,0 +1,11 @@
+id,name,type,messages_total,messages_unread
+INBOX,INBOX,system,142,4
+SENT,SENT,system,87,0
+SPAM,SPAM,system,12,0
+TRASH,TRASH,system,3,0
+DRAFT,DRAFT,system,2,0
+Label_1,Clients,user,64,1
+Label_2,Invoices,user,38,0
+Label_3,Receipts,user,22,1
+Label_4,Personal,user,18,2
+Label_5,Newsletters,user,31,0

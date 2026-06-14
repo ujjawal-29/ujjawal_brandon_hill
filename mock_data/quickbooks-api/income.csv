@@ -1,0 +1,12 @@
+id,date,customer,description,invoice_number,amount,currency,payment_method,status,deposit_account,memo
+INC-0901,2026-09-05,Nina Vasquez,Sep retainer - boutique brand maintenance,HDS-2026-0917,375.00,USD,Stripe,Paid,Business Checking,Monthly retainer
+INC-0902,2026-09-10,Patrick Hale,Q3 signage batch - Hale Realty,HDS-2026-0918,1125.00,USD,,Outstanding,, Invoice sent 09/10 - no payment received
+INC-0903,2026-09-12,Dina Wu / Mountain Heritage Arts,Annual report progress payment,HDS-2026-0919,800.00,USD,Stripe,Paid,Business Checking,Progress pmt 2 of 3
+INC-0904,2026-09-18,Willow & Co,Logo round 2 revision,HDS-2026-0920,562.50,USD,Stripe,Paid,Business Checking,7.5 hrs at $75/hr
+INC-0905,2026-09-24,Elk Valley Farm,Brand package milestone 1,HDS-2026-0921,1250.00,USD,Stripe,Paid,Business Checking,50% deposit on $2500 pkg
+INC-0906,2026-09-29,Nina Vasquez,Webflow maintenance - boutique site,HDS-2026-0922,150.00,USD,Stripe,Paid,Business Checking,2 hrs at $75/hr
+INC-0907,2026-08-02,Nina Vasquez,Aug retainer - boutique brand maintenance,HDS-2026-0910,375.00,USD,Stripe,Paid,Business Checking,Monthly retainer
+INC-0908,2026-08-05,Patrick Hale,Q2 print materials - Hale Realty,HDS-2026-0911,1125.00,USD,Stripe,Paid,Business Checking,Quarterly signage
+INC-0909,2026-08-10,Dina Wu / Mountain Heritage Arts,Annual report progress payment,HDS-2026-0912,800.00,USD,Stripe,Paid,Business Checking,Progress pmt 1 of 3
+INC-0910,2026-08-15,Branding client,Full brand identity - Greenbriar Candles,HDS-2026-0913,1350.00,USD,Stripe,Paid,Business Checking,Final payment
+INC-0911,2026-08-22,Misc,Webflow maintenance - misc client,HDS-2026-0914,225.00,USD,Stripe,Paid,Business Checking,3 hrs
